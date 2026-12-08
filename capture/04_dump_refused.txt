@@ -1,0 +1,6 @@
+[INTERLOCK] 拒绝执行: 缺少环境变量 WXLENS_DUMP=I-KNOW-THIS-COPIES-FILES
+  完整示例:
+    WXLENS_DUMP=I-KNOW-THIS-COPIES-FILES wxlens.py --root <目录> --dump <隔离区目录> --yes
+  --dump 是复制到隔离区, 不删除任何文件; 但请确认你真的需要。
+
+[exit=2]

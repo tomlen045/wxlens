@@ -1,0 +1,13 @@
+
+未找到微信附件目录（我不会乱猜）。
+请人工确认路径后用 --root 指给 wxlens:
+
+  macOS (微信 4.x):  ~/Library/Group Containers/5A4RE8SF68.com.tencent.xinWeChat/
+            在其中找到含 msg/file 或 MessageTemp 的子目录
+  macOS (微信 3.x):  ~/Library/Containers/com.tencent.xinWeChat/Data/...
+  Windows:           文档/WeChat Files/<你的微信ID>/FileStorage/File
+            或 微信 4.x: 文档/xwechat_files/<微信ID>/msg/file
+
+示例:
+  python3 wxlens.py --root "~/Library/.../msg/file"
+若系统弹窗要求访问微信目录权限, 点允许(只读扫描, 不改任何文件)。

@@ -1,0 +1,2 @@
+$ python3 wxlens.py --selftest
+wxlens selftest: 39/39 assertions green (0.5s)
